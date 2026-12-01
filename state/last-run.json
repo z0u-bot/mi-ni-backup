@@ -1,22 +1,36 @@
 {
- "ran_at": "2026-11-30T13:52:19+00:00",
+ "ran_at": "2026-12-01T21:20:21+00:00",
  "mirror": "z0u-bot/mi-ni-mirror",
  "backup": "z0u-bot/mi-ni-backup",
  "backup_bucket": "z0u-bot/mi-ni-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/mi-ni.git",
-  "sha": "a24a8402492c79bfcbb2167a72b0327976a8abb4"
+  "sha": "460102946bf0180deef9e09d52f8174092ab9a8c",
+  "snapshot": "snap/2026-12-01"
  },
  "store": {
   "source": "z0u/mi-ni-store",
-  "seen": 152,
+  "seen": 156,
+  "copied": 6,
+  "bytes": 44576,
   "commits": [
-   "b495ea736708e403f8a87d37f6d2d389f68c6a01"
+   "5c8ceb9690c0d640d80ae236d7d71222cdbd1098"
   ]
  },
  "pub": {
   "source": "z0u/mi-ni-pub",
-  "seen": 73
+  "seen": 81,
+  "copied": 8,
+  "commits": [
+   "b8299ac121b1f1cf4134a484c0bdff86c1231465",
+   "33fc7b74696643336bf4dd050b37a92ee52b3cec",
+   "bd1bf57f25c171b48ec4f700c765a045d2b525a3",
+   "177c4b725e381690ee43f5ee6de21de3bca355e1",
+   "1f6a0e15ef5be85efddbe0cae16e684487db833e",
+   "4d4b4249ff1d70ea33ab1be241a1652ce1d2044d",
+   "552a7b647d8c09c27ddcc12d0adb677f297c8368",
+   "b2fdfd892b8ecebca802a35e517b652b2cb27dd5"
+  ]
  }
 }
