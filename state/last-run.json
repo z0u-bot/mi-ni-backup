@@ -1,13 +1,12 @@
 {
- "ran_at": "2026-12-03T02:30:49+00:00",
+ "ran_at": "2026-12-04T04:27:09+00:00",
  "mirror": "z0u-bot/mi-ni-mirror",
  "backup": "z0u-bot/mi-ni-backup",
  "backup_bucket": "z0u-bot/mi-ni-backup-store",
  "dry_run": false,
  "code": {
   "source": "https://github.com/z0u/mi-ni.git",
-  "sha": "624a8f3f907b014a61c46222f6d16a10020b01f9",
-  "snapshot": "snap/2026-12-03"
+  "sha": "624a8f3f907b014a61c46222f6d16a10020b01f9"
  },
  "store": {
   "source": "z0u/mi-ni-store",
